@@ -1,0 +1,14 @@
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Solver & F. & Profit/day (USDT) & Trades & Unm.\ (\%) & Diff. & $p$ \\
+\midrule
+Exact & N & 4662 $\pm$418 & 4199 & 11 & -- & -- \\
+Exact & L & 4938 $\pm$368 & 4030 & 9 & -- & -- \\
+Greedy & L & 4913 $\pm$378 & 3966 & 9 & -24 & <0.001 \\
+SA & L & 4665 $\pm$347 & 3548 & 8 & -272 & 0.726 \\
+Random & L & 4736 $\pm$399 & 4039 & 9 & -201 & 0.020 \\
+QAOA, no lat. & L & 4868 $\pm$377 & 3976 & 9 & -70 & <0.001 \\
+QAOA, cold & L & 0 $\pm$0 & 0 & 0 & -4938 & 1.000 \\
+QAOA, warm & L & 4753 $\pm$325 & 3863 & 9 & -184 & 0.049 \\
+\bottomrule
+\end{tabular}

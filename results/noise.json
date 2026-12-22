@@ -1,0 +1,546 @@
+[
+  {
+    "n": 6,
+    "f_star": 13.07614724403404,
+    "ideal": {
+      "feasible_share": 1.0,
+      "mean_f": 0.9882880840547803,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 1.0,
+      "mean_f": 0.9412749022199657,
+      "gap": 0.0,
+      "two_qubit_gates": 30,
+      "depth": 76,
+      "duration_s": 4.112e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 28.76776596860043,
+    "ideal": {
+      "feasible_share": 0.99609375,
+      "mean_f": 0.7020236122773467,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.9873046875,
+      "mean_f": 0.6698240319970505,
+      "gap": 0.0,
+      "two_qubit_gates": 69,
+      "depth": 181,
+      "duration_s": 6.6399999999999966e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 15.75740333584344,
+    "ideal": {
+      "feasible_share": 1.0,
+      "mean_f": 0.8993158845164408,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 1.0,
+      "mean_f": 0.8434047569188838,
+      "gap": 0.0,
+      "two_qubit_gates": 69,
+      "depth": 181,
+      "duration_s": 6.6399999999999966e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 18.07353100230897,
+    "ideal": {
+      "feasible_share": 1.0,
+      "mean_f": 0.9539657262955996,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 1.0,
+      "mean_f": 0.9263077038509514,
+      "gap": 0.0,
+      "two_qubit_gates": 24,
+      "depth": 72,
+      "duration_s": 3.4000000000000013e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 13.003144742147509,
+    "ideal": {
+      "feasible_share": 0.9833984375,
+      "mean_f": 0.9188130059082354,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.9052734375,
+      "mean_f": 0.8119048145217986,
+      "gap": 0.0,
+      "two_qubit_gates": 69,
+      "depth": 181,
+      "duration_s": 6.6399999999999966e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 17.253298068945124,
+    "ideal": {
+      "feasible_share": 0.9755859375,
+      "mean_f": 0.656895861906298,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.8779296875,
+      "mean_f": 0.5777057304898437,
+      "gap": 0.0,
+      "two_qubit_gates": 69,
+      "depth": 181,
+      "duration_s": 6.6399999999999966e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 16.361354377293395,
+    "ideal": {
+      "feasible_share": 1.0,
+      "mean_f": 0.9261242197185683,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 1.0,
+      "mean_f": 0.8943580628592587,
+      "gap": 0.0,
+      "two_qubit_gates": 24,
+      "depth": 79,
+      "duration_s": 3.6240000000000012e-06
+    }
+  },
+  {
+    "n": 6,
+    "f_star": 20.557102185447555,
+    "ideal": {
+      "feasible_share": 0.9736328125,
+      "mean_f": 0.6995283490706599,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.88671875,
+      "mean_f": 0.6176519581479939,
+      "gap": 0.0,
+      "two_qubit_gates": 69,
+      "depth": 181,
+      "duration_s": 6.6399999999999966e-06
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 26.76319422202925,
+    "ideal": {
+      "feasible_share": 0.953125,
+      "mean_f": 0.770227172818133,
+      "gap": -1.3274625029161133e-16
+    },
+    "noisy": {
+      "feasible_share": 0.7705078125,
+      "mean_f": 0.5681925729747299,
+      "gap": -1.3274625029161133e-16,
+      "two_qubit_gates": 141,
+      "depth": 222,
+      "duration_s": 8.367999999999992e-06
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 10.604947105155434,
+    "ideal": {
+      "feasible_share": 0.1572265625,
+      "mean_f": 0.06881875517924868,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.103515625,
+      "mean_f": 0.04720392430577787,
+      "gap": 0.0,
+      "two_qubit_gates": 222,
+      "depth": 451,
+      "duration_s": 1.669600000000005e-05
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 7.1589833533413865,
+    "ideal": {
+      "feasible_share": 0.3876953125,
+      "mean_f": 0.1822121621550819,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.3349609375,
+      "mean_f": 0.15417627083004046,
+      "gap": 0.0,
+      "two_qubit_gates": 141,
+      "depth": 222,
+      "duration_s": 8.367999999999992e-06
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 22.353324331640657,
+    "ideal": {
+      "feasible_share": 0.53515625,
+      "mean_f": 0.2656271581520771,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.447265625,
+      "mean_f": 0.22816602779046463,
+      "gap": 0.0,
+      "two_qubit_gates": 141,
+      "depth": 222,
+      "duration_s": 8.367999999999992e-06
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 22.188522207249157,
+    "ideal": {
+      "feasible_share": 0.9990234375,
+      "mean_f": 0.6739585068473041,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.751953125,
+      "mean_f": 0.460431020799436,
+      "gap": 0.0,
+      "two_qubit_gates": 147,
+      "depth": 351,
+      "duration_s": 1.2628000000000022e-05
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 33.54697140779796,
+    "ideal": {
+      "feasible_share": 0.939453125,
+      "mean_f": 0.6033922762855364,
+      "gap": 2.1180533024061159e-16
+    },
+    "noisy": {
+      "feasible_share": 0.7587890625,
+      "mean_f": 0.448892081153753,
+      "gap": 2.1180533024061159e-16,
+      "two_qubit_gates": 141,
+      "depth": 222,
+      "duration_s": 8.367999999999992e-06
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 4.992480623373393,
+    "ideal": {
+      "feasible_share": 0.267578125,
+      "mean_f": 0.11600575586368295,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.203125,
+      "mean_f": 0.09971393524610317,
+      "gap": 0.0,
+      "two_qubit_gates": 147,
+      "depth": 339,
+      "duration_s": 1.1964000000000016e-05
+    }
+  },
+  {
+    "n": 8,
+    "f_star": 16.128354263401594,
+    "ideal": {
+      "feasible_share": 0.9892578125,
+      "mean_f": 0.3658615018080753,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.712890625,
+      "mean_f": 0.2801641562274221,
+      "gap": 0.0,
+      "two_qubit_gates": 225,
+      "depth": 412,
+      "duration_s": 1.5760000000000035e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 19.716522812760267,
+    "ideal": {
+      "feasible_share": 0.3779296875,
+      "mean_f": 0.17305548400433793,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.24609375,
+      "mean_f": 0.10645336210775015,
+      "gap": 0.0,
+      "two_qubit_gates": 297,
+      "depth": 523,
+      "duration_s": 1.8632000000000028e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 26.74588067851582,
+    "ideal": {
+      "feasible_share": 0.626953125,
+      "mean_f": 0.2400697029793806,
+      "gap": 0.05351054458401406
+    },
+    "noisy": {
+      "feasible_share": 0.416015625,
+      "mean_f": 0.18078833688319326,
+      "gap": 0.036117983709864014,
+      "two_qubit_gates": 297,
+      "depth": 495,
+      "duration_s": 1.848400000000002e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 16.14267636304332,
+    "ideal": {
+      "feasible_share": 0.96484375,
+      "mean_f": 0.3690683957831972,
+      "gap": 0.1184406422939242
+    },
+    "noisy": {
+      "feasible_share": 0.685546875,
+      "mean_f": 0.27879625122601137,
+      "gap": 0.009279626821463861,
+      "two_qubit_gates": 297,
+      "depth": 495,
+      "duration_s": 1.848400000000002e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 16.502910575471997,
+    "ideal": {
+      "feasible_share": 0.099609375,
+      "mean_f": 0.04013193414995796,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.0830078125,
+      "mean_f": 0.04075756115688651,
+      "gap": 0.0,
+      "two_qubit_gates": 93,
+      "depth": 221,
+      "duration_s": 8.307999999999994e-06
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 7.939233626888834,
+    "ideal": {
+      "feasible_share": 0.640625,
+      "mean_f": 0.27225215697267496,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.4150390625,
+      "mean_f": 0.18517639513180814,
+      "gap": 0.0,
+      "two_qubit_gates": 297,
+      "depth": 523,
+      "duration_s": 1.8632000000000028e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 27.047045645575768,
+    "ideal": {
+      "feasible_share": 0.951171875,
+      "mean_f": 0.5872892733026626,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.640625,
+      "mean_f": 0.36006039178964655,
+      "gap": 0.0,
+      "two_qubit_gates": 297,
+      "depth": 523,
+      "duration_s": 1.8632000000000028e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 12.533173005349495,
+    "ideal": {
+      "feasible_share": 0.013671875,
+      "mean_f": 0.006148591952322669,
+      "gap": 0.1348446025769454
+    },
+    "noisy": {
+      "feasible_share": 0.0263671875,
+      "mean_f": 0.012769013892883808,
+      "gap": 0.0,
+      "two_qubit_gates": 144,
+      "depth": 325,
+      "duration_s": 1.1504000000000012e-05
+    }
+  },
+  {
+    "n": 10,
+    "f_star": 15.08413537021453,
+    "ideal": {
+      "feasible_share": 0.9619140625,
+      "mean_f": 0.4902152963679122,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.619140625,
+      "mean_f": 0.2973642366887054,
+      "gap": 0.0,
+      "two_qubit_gates": 297,
+      "depth": 495,
+      "duration_s": 1.848400000000002e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 8.398454749265477,
+    "ideal": {
+      "feasible_share": 0.07421875,
+      "mean_f": 0.03594478581142389,
+      "gap": 0.026092090570980546
+    },
+    "noisy": {
+      "feasible_share": 0.0478515625,
+      "mean_f": 0.02134344380695125,
+      "gap": -2.115099613480217e-16,
+      "two_qubit_gates": 228,
+      "depth": 377,
+      "duration_s": 1.3860000000000028e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 13.68285219972435,
+    "ideal": {
+      "feasible_share": 0.970703125,
+      "mean_f": 0.46296122736518025,
+      "gap": 0.06861280242532107
+    },
+    "noisy": {
+      "feasible_share": 0.5498046875,
+      "mean_f": 0.2554028207244313,
+      "gap": 0.003180057472119667,
+      "two_qubit_gates": 369,
+      "depth": 529,
+      "duration_s": 1.9084000000000026e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 18.14993084528436,
+    "ideal": {
+      "feasible_share": 0.935546875,
+      "mean_f": 0.2842182580874312,
+      "gap": 0.06824024754005052
+    },
+    "noisy": {
+      "feasible_share": 0.4541015625,
+      "mean_f": 0.11732918338243196,
+      "gap": 0.0,
+      "two_qubit_gates": 480,
+      "depth": 856,
+      "duration_s": 3.4975999999999965e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 26.94870047407802,
+    "ideal": {
+      "feasible_share": 0.9990234375,
+      "mean_f": 0.6502780977860771,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.4365234375,
+      "mean_f": 0.24379734925421492,
+      "gap": 0.0,
+      "two_qubit_gates": 480,
+      "depth": 856,
+      "duration_s": 3.4975999999999965e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 17.885770891144332,
+    "ideal": {
+      "feasible_share": 0.9970703125,
+      "mean_f": 0.5547070261182218,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.6484375,
+      "mean_f": 0.3341434586472908,
+      "gap": 0.0,
+      "two_qubit_gates": 216,
+      "depth": 351,
+      "duration_s": 1.419200000000003e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 21.482513114335674,
+    "ideal": {
+      "feasible_share": 0.9794921875,
+      "mean_f": 0.3969572135695873,
+      "gap": 0.10065330542773773
+    },
+    "noisy": {
+      "feasible_share": 0.5390625,
+      "mean_f": 0.23364277664818411,
+      "gap": 0.0,
+      "two_qubit_gates": 480,
+      "depth": 856,
+      "duration_s": 3.4975999999999965e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 21.179634233029635,
+    "ideal": {
+      "feasible_share": 0.9951171875,
+      "mean_f": 0.6761477515521496,
+      "gap": 0.0
+    },
+    "noisy": {
+      "feasible_share": 0.548828125,
+      "mean_f": 0.330506482307694,
+      "gap": 0.0,
+      "two_qubit_gates": 312,
+      "depth": 441,
+      "duration_s": 2.0883999999999985e-05
+    }
+  },
+  {
+    "n": 12,
+    "f_star": 8.981155008077252,
+    "ideal": {
+      "feasible_share": 0.150390625,
+      "mean_f": 0.06945327215317969,
+      "gap": 1.9778712624408264e-16
+    },
+    "noisy": {
+      "feasible_share": 0.087890625,
+      "mean_f": 0.04128288556657105,
+      "gap": 1.9778712624408264e-16,
+      "two_qubit_gates": 480,
+      "depth": 856,
+      "duration_s": 3.4975999999999965e-05
+    }
+  }
+]

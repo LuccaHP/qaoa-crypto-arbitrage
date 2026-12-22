@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+# smoke-test outputs (ARBQ_QUICK=1)
+results_quick/
+figures_quick/

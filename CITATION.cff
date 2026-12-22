@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "arbq: QAOA route and size allocation for cryptocurrency cross-exchange arbitrage"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/pag-lucca/qaoa-crypto-arbitrage"
+authors:
+  - given-names: Lucca Henrique
+    family-names: Pereira
+    affiliation: "Instituto de Tecnologia e Liderança (Inteli)"
+  - given-names: Marlos do Carmo
+    family-names: Guedes
+    affiliation: "Instituto de Tecnologia e Liderança (Inteli)"
+  - given-names: Vinícius Maciel
+    family-names: Flor
+    affiliation: "Instituto de Tecnologia e Liderança (Inteli)"
+  - given-names: Otávio de Carvalho
+    family-names: Vasconcelos
+    affiliation: "Instituto de Tecnologia e Liderança (Inteli)"
+preferred-citation:
+  type: conference-paper
+  title: "Quantum Route Selection for Cryptocurrency Cross-Exchange Arbitrage: Evaluating QAOA for Trade-Size and Capital Allocation"
+  authors:
+    - given-names: Lucca Henrique
+      family-names: Pereira
+    - given-names: Marlos do Carmo
+      family-names: Guedes
+    - given-names: Vinícius Maciel
+      family-names: Flor
+    - given-names: Otávio de Carvalho
+      family-names: Vasconcelos
+  institution:
+    name: "Instituto de Tecnologia e Liderança (Inteli), São Paulo, Brazil"
+  year: 2026

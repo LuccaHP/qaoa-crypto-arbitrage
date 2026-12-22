@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arbq"
+version = "1.0.0"
+description = "Quantum route selection for cryptocurrency cross-exchange arbitrage: QAOA for trade-size and capital allocation (code accompanying the paper)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Lucca Henrique Pereira"},
+  {name = "Marlos do Carmo Guedes"},
+  {name = "Vinícius Maciel Flor"},
+  {name = "Otávio de Carvalho Vasconcelos"},
+]
+dependencies = [
+  "numpy>=2.0",
+  "scipy>=1.14",
+  "scikit-learn>=1.5",
+  "matplotlib>=3.8",
+  "qiskit>=2.0",
+  "qiskit-aer>=0.17",
+  "qiskit-ibm-runtime>=0.40",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

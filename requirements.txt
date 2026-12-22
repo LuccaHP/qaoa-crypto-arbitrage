@@ -1,0 +1,9 @@
+# Exact versions used to produce the results in results/ (Python 3.12).
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+qiskit==2.6.3
+qiskit-aer==0.18.4
+qiskit-ibm-runtime==0.53.0
+pytest==9.2.0
