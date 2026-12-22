@@ -4,7 +4,7 @@
 
 [![tests](https://github.com/pag-lucca/qaoa-crypto-arbitrage/actions/workflows/tests.yml/badge.svg)](https://github.com/pag-lucca/qaoa-crypto-arbitrage/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Qiskit](https://img.shields.io/badge/qiskit-2.6-6929c4)
 
 This repository accompanies the paper
@@ -63,7 +63,7 @@ One QAOA run serves many orders. The paper's Fig. 1 shows the timeline, and
 
 ## Installation
 
-Python ≥ 3.10.
+Python ≥ 3.12 (required by the pinned NumPy 2.5).
 
 ```bash
 git clone https://github.com/pag-lucca/qaoa-crypto-arbitrage.git
@@ -211,7 +211,7 @@ The 76 tests cover:
 * **Statistics and hardware time.** Eq. (12), native-gate transpilation, the Wilcoxon,
   Holm and Hodges–Lehmann procedures, and the power analysis.
 
-CI (`.github/workflows/tests.yml`) runs the tests on Python 3.11 and 3.12, then runs
+CI (`.github/workflows/tests.yml`) runs the tests on Python 3.12 and 3.13, then runs
 the whole pipeline in quick mode.
 
 ## Limitations

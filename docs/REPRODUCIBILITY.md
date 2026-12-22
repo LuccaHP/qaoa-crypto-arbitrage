@@ -2,7 +2,7 @@
 
 ## Environment
 
-* Python 3.10 or later (the results were produced with Python 3.12 on macOS, arm64)
+* Python 3.12 or later (the results were produced with Python 3.12 on macOS, arm64)
 * Exact package versions: `requirements.txt`
 
 ```bash

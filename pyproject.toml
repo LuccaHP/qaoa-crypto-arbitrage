@@ -7,7 +7,7 @@ name = "arbq"
 version = "1.0.0"
 description = "Quantum route selection for cryptocurrency cross-exchange arbitrage: QAOA for trade-size and capital allocation (code accompanying the paper)"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = {text = "MIT"}
 authors = [
   {name = "Lucca Henrique Pereira"},
