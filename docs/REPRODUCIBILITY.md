@@ -53,7 +53,7 @@ machine expect a few hours. `ARBQ_WORKERS` sets the number of worker processes
 
 ## Smoke run
 
-`ARBQ_QUICK=1 scripts/run_all.sh` shrinks the split to 3/2/3 days and the
+`ARBQ_QUICK=1 scripts/run_all.sh` shrinks the split to 3/2/3 six-hour days, caps COBYLA at 60 evaluations per depth and shrinks the
 benchmark to a few instances per size. It writes to `results_quick/` and
 `figures_quick/` and finishes in a few minutes. CI runs it on every push. Its
 numbers are not the paper's: the samples are far too small for the hypothesis

@@ -176,6 +176,8 @@ def get_config() -> Config:
     if not QUICK:
         return Config()
     return Config(
+        market=MarketConfig(seconds_per_day=6 * 3_600),
+        solver=SolverConfig(cobyla_maxiter=60),
         split=SplitConfig(train_days=3, valid_days=2, test_days=3),
         bench=BenchmarkConfig(instances_per_size=4, noisy_instances=2, calibration_instances=6,
                               penalty_instances=3, sizes=(6, 8, 10, 12, 14), noisy_sizes=(6, 8)),
