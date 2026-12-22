@@ -2,7 +2,7 @@
 
 **Evaluating QAOA for trade-size and capital allocation: code, data generator and results**
 
-[![tests](https://github.com/pag-lucca/qaoa-crypto-arbitrage/actions/workflows/tests.yml/badge.svg)](https://github.com/pag-lucca/qaoa-crypto-arbitrage/actions/workflows/tests.yml)
+[![tests](https://github.com/LuccaHP/qaoa-crypto-arbitrage/actions/workflows/tests.yml/badge.svg)](https://github.com/LuccaHP/qaoa-crypto-arbitrage/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Qiskit](https://img.shields.io/badge/qiskit-2.6-6929c4)
@@ -66,7 +66,7 @@ One QAOA run serves many orders. The paper's Fig. 1 shows the timeline, and
 Python ≥ 3.12 (required by the pinned NumPy 2.5).
 
 ```bash
-git clone https://github.com/pag-lucca/qaoa-crypto-arbitrage.git
+git clone https://github.com/LuccaHP/qaoa-crypto-arbitrage.git
 cd qaoa-crypto-arbitrage
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt      # exact versions used for the results

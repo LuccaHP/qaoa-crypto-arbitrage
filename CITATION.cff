@@ -3,7 +3,7 @@ message: "If you use this code, please cite the paper below."
 title: "arbq: QAOA route and size allocation for cryptocurrency cross-exchange arbitrage"
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/pag-lucca/qaoa-crypto-arbitrage"
+repository-code: "https://github.com/LuccaHP/qaoa-crypto-arbitrage"
 authors:
   - given-names: Lucca Henrique
     family-names: Pereira
